@@ -16,7 +16,7 @@ Vital Rhythms is designed to be a tool for personal health tracking and informat
 ---
 
 ## 2. Intellectual Property
-*   **Ownership:** The App, including its source code, design, graphics, user interface, and "witty one-liners," is the proprietary property of the developer ([Your Name/Organization]) and is protected by copyright and other intellectual property laws.
+*   **Ownership:** The App, including its source code, design, graphics, user interface, and "witty one-liners," is the proprietary property of the developer (Shriansh Shrivastava) and is protected by copyright and other intellectual property laws.
 *   **License:** We grant you a personal, non-exclusive, non-transferable, and limited license to use the App for personal, non-commercial purposes on devices you own or control.
 *   **Restrictions:** You may not decompile, reverse engineer, disassemble, attempt to derive the source code of, modify, or create derivative works of the App.
 
