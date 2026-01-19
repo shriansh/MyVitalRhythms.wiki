@@ -51,9 +51,8 @@ You have total control over your information:
 ## 5. Contact & Support
 If you have any questions about this policy or how your data is handled, please reach out to us:
 
-* **Developer:** [Your Name/Organization]
-* **GitHub:** [Link to your Profile/Repository]
-* **Email:** [Your Support Email]
+* **Developer:** Shriansh Shrivastava
+* **Email:** myvitalrhythms-support@shriansh.com
 
 ---
 
