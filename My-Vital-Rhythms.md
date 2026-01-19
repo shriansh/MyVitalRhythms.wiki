@@ -46,9 +46,9 @@ Vital Rhythms is a tool for **informational purposes only.**
 
 ## 📚 Documentation
 Explore the rest of our wiki for detailed information:
-*   [[Privacy Policy]] – How we protect your data.
-*   [[Terms and Conditions]] – Usage guidelines.
-*   [[Accessibility Support]] – How we've designed for everyone.
+*   [[My Vital Rhythms Privacy Policy]] – How we protect your data.
+*   [[My Vital Rhythms Terms]] – Usage guidelines.
+*   [[Accessibility Features]] – How we've designed for everyone.
 
 ---
 
