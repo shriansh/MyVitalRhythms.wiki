@@ -1,4 +1,4 @@
-# Accessibility Support in Vital Rhythms
+# Accessibility Support in My Vital Rhythms
 
 At **Vital Rhythms**, we believe that health tracking should be inclusive. We have designed the app to be as accessible as possible, leveraging iOS system features and custom tactile feedback to ensure a great experience for all users.
 
